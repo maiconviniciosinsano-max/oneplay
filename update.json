@@ -1,8 +1,8 @@
 {
-    "versionCode":  53,
-    "versionName":  "1.8.0",
-    "url":  "https://github.com/maiconviniciosinsano-max/oneplay/releases/download/v1.8.0/OnePlay-1.8.0.apk",
-    "size":  3919840,
-    "sha256":  "d1230cdc66504ebbb4418cf267d10a503df6f0058dafd61247810cc88cc9b0f0",
-    "notes":  "Deixa o app mais rapido e sem engasgos: troca de categoria e abertura mais leves, e a atualizacao da lista nao fica mais presa."
+    "versionCode":  55,
+    "versionName":  "1.8.1",
+    "url":  "https://github.com/maiconviniciosinsano-max/oneplay/releases/download/v1.8.1/OnePlay-1.8.1.apk",
+    "size":  3903416,
+    "sha256":  "0f221baedd07dfa2a5ac519a91425eacd54769106331fbc24121b640cfcc78fc",
+    "notes":  "Fim da decoracao de Natal: a identidade volta ao roxo da marca. Esta versao tambem esta mais leve e estavel em TV e TV box - menos travamentos e abertura mais rapida."
 }
