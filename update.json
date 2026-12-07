@@ -1,8 +1,8 @@
 {
-    "versionCode":  56,
-    "versionName":  "1.8.2",
-    "url":  "https://github.com/maiconviniciosinsano-max/oneplay/releases/download/v1.8.2/OnePlay-1.8.2.apk",
-    "size":  3903416,
-    "sha256":  "12acb922aaab8ab3fc1b9359c718aa37d194202e16be35f6eeb0c92fad3b67dc",
-    "notes":  "Reproducao muito mais estavel em internet ruim: o player agora insiste mais antes de parar, guarda mais video adiantado e reconecta sozinho em quedas curtas de rede. Menos \"parou e ficou carregando\" na TV, no TV box e no celular."
+    "versionCode":  57,
+    "versionName":  "1.8.3",
+    "url":  "https://github.com/maiconviniciosinsano-max/oneplay/releases/download/v1.8.3/OnePlay-1.8.3.apk",
+    "size":  3919800,
+    "sha256":  "35885a2bc4e74bfc7a16410047a832676cb16d2073b127f635cf2da7462a4810",
+    "notes":  "Favoritos de series: a estrela agora favorita a serie, que aparece uma vez so na lista. Tocar no favorito abre a lista de episodios no episodio em que voce parou, e o Voltar do player volta para os episodios. Favoritos antigos continuam funcionando."
 }
