@@ -1,8 +1,8 @@
 {
-    "versionCode":  55,
-    "versionName":  "1.8.1",
-    "url":  "https://github.com/maiconviniciosinsano-max/oneplay/releases/download/v1.8.1/OnePlay-1.8.1.apk",
+    "versionCode":  56,
+    "versionName":  "1.8.2",
+    "url":  "https://github.com/maiconviniciosinsano-max/oneplay/releases/download/v1.8.2/OnePlay-1.8.2.apk",
     "size":  3903416,
-    "sha256":  "0f221baedd07dfa2a5ac519a91425eacd54769106331fbc24121b640cfcc78fc",
-    "notes":  "Fim da decoracao de Natal: a identidade volta ao roxo da marca. Esta versao tambem esta mais leve e estavel em TV e TV box - menos travamentos e abertura mais rapida."
+    "sha256":  "12acb922aaab8ab3fc1b9359c718aa37d194202e16be35f6eeb0c92fad3b67dc",
+    "notes":  "Reproducao muito mais estavel em internet ruim: o player agora insiste mais antes de parar, guarda mais video adiantado e reconecta sozinho em quedas curtas de rede. Menos \"parou e ficou carregando\" na TV, no TV box e no celular."
 }
