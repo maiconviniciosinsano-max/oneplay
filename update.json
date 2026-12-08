@@ -1,8 +1,8 @@
 {
-    "versionCode":  57,
-    "versionName":  "1.8.3",
-    "url":  "https://github.com/maiconviniciosinsano-max/oneplay/releases/download/v1.8.3/OnePlay-1.8.3.apk",
-    "size":  3919800,
-    "sha256":  "35885a2bc4e74bfc7a16410047a832676cb16d2073b127f635cf2da7462a4810",
-    "notes":  "Favoritos de series: a estrela agora favorita a serie, que aparece uma vez so na lista. Tocar no favorito abre a lista de episodios no episodio em que voce parou, e o Voltar do player volta para os episodios. Favoritos antigos continuam funcionando."
+    "versionCode":  58,
+    "versionName":  "1.8.4",
+    "url":  "https://github.com/maiconviniciosinsano-max/oneplay/releases/download/v1.8.4/OnePlay-1.8.4.apk",
+    "size":  3952568,
+    "sha256":  "2f4fc6356bd8bbae436900c26d7dc16b9e8109871817c54ae0550674782f1555",
+    "notes":  "Renovacao pelo app mais segura: nunca renova duas vezes. Melhorias de estabilidade e visual."
 }
