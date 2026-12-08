@@ -1,8 +1,8 @@
 {
-    "versionCode":  59,
-    "versionName":  "1.8.5",
-    "url":  "https://github.com/maiconviniciosinsano-max/oneplay/releases/download/v1.8.5/OnePlay-1.8.5.apk",
+    "versionCode":  60,
+    "versionName":  "1.8.6",
+    "url":  "https://github.com/maiconviniciosinsano-max/oneplay/releases/download/v1.8.6/OnePlay-1.8.6.apk",
     "size":  4763052,
-    "sha256":  "dd4c4ed2f24e542fa1f05a933ac076e262ec05f542145f32248c8d2b68445745",
-    "notes":  "Tela inicial repaginada, igual ao layout aprovado. Visual novo, mais bonito e rapido."
+    "sha256":  "1da0b51f9abe4bb3b29489468c77cfa299929b044232934d7efd283da1a06aa9",
+    "notes":  "Player mais leve e controles (HUD) mais rapidos. Correcao de memoria para aparelhos com pouca RAM (travava e voltava para a tela inicial). Melhorias de estabilidade."
 }
