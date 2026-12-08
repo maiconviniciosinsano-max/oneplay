@@ -1,8 +1,8 @@
 {
-    "versionCode":  58,
-    "versionName":  "1.8.4",
-    "url":  "https://github.com/maiconviniciosinsano-max/oneplay/releases/download/v1.8.4/OnePlay-1.8.4.apk",
-    "size":  4285788,
-    "sha256":  "65f1a55a8b541089e7ee71d40754fd68bf2d39df13173ec283bbb7cf8c360acd",
-    "notes":  "Logo interno (Natal) corrigido. Renovacao pelo app mais segura: nunca renova duas vezes. Melhorias de estabilidade e visual."
+    "versionCode":  59,
+    "versionName":  "1.8.5",
+    "url":  "https://github.com/maiconviniciosinsano-max/oneplay/releases/download/v1.8.5/OnePlay-1.8.5.apk",
+    "size":  4763052,
+    "sha256":  "dd4c4ed2f24e542fa1f05a933ac076e262ec05f542145f32248c8d2b68445745",
+    "notes":  "Tela inicial repaginada, igual ao layout aprovado. Visual novo, mais bonito e rapido."
 }
