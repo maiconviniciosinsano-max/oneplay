@@ -1,8 +1,8 @@
 {
-    "versionCode":  61,
-    "versionName":  "1.8.7",
-    "url":  "https://github.com/maiconviniciosinsano-max/oneplay/releases/download/v1.8.7/OnePlay-1.8.7.apk",
+    "versionCode":  62,
+    "versionName":  "1.8.8",
+    "url":  "https://github.com/maiconviniciosinsano-max/oneplay/releases/download/v1.8.8/OnePlay-1.8.8.apk",
     "size":  4763052,
-    "sha256":  "59df3d102dd31f7c3b4e1b60c9f9b9065cdcbb09d721cf7ed632c890c40e7551",
-    "notes":  "Melhorias de conexao da lista (corrige erro de certificado) e estabilidade."
+    "sha256":  "e3ae58046623f22a2278038c2468ef161b8aa2b45b2f738b559d03f3217660a4",
+    "notes":  "Corrige o painel \u0027Sincronizando sua lista\u0027 que ficava preso em algumas TVs. Agora a lista abre mesmo em aparelhos com pouca memoria e listas grandes, e nao trava mais: se algo falhar, aparece \u0027Tentar de novo\u0027."
 }
