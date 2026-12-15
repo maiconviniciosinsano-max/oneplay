@@ -1,8 +1,8 @@
 {
-    "versionCode":  62,
-    "versionName":  "1.8.8",
-    "url":  "https://github.com/maiconviniciosinsano-max/oneplay/releases/download/v1.8.8/OnePlay-1.8.8.apk",
+    "versionCode":  63,
+    "versionName":  "1.8.9",
+    "url":  "https://github.com/maiconviniciosinsano-max/oneplay/releases/download/v1.8.9/OnePlay-1.8.9.apk",
     "size":  4763052,
-    "sha256":  "e3ae58046623f22a2278038c2468ef161b8aa2b45b2f738b559d03f3217660a4",
-    "notes":  "Corrige o painel \u0027Sincronizando sua lista\u0027 que ficava preso em algumas TVs. Agora a lista abre mesmo em aparelhos com pouca memoria e listas grandes, e nao trava mais: se algo falhar, aparece \u0027Tentar de novo\u0027."
+    "sha256":  "240dd54646ecc91116693c5213982bb84b099cdf33a9f76e2007859611b665e9",
+    "notes":  "Ao abrir a lista, o app avisa na tela o motivo quando o painel recusa a linha (conta vencida, desativada, senha errada, telas demais) e passa a mostrar a lista em partes, para a TV nao ficar presa em Sincronizando."
 }
